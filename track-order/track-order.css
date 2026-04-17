@@ -1,0 +1,102 @@
+.driver-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f1f8e9;
+}
+
+.track-main {
+    flex: 1;
+    padding: 25px;
+}
+
+/* Header */
+.page-header h1 {
+    color: #1b5e20;
+    font-size: 2rem;
+}
+
+.page-header p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Layout */
+.track-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.left-panel,
+.right-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Card */
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+/* Timeline */
+.timeline-step {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.completed {
+    background: #2e7d32;
+}
+
+.pending {
+    background: #ccc;
+}
+
+/* Info */
+.info {
+    margin-bottom: 10px;
+    color: #444;
+}
+
+/* OTP */
+#otpInput {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    margin: 10px 0;
+}
+
+#confirmBtn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg,#2e7d32,#1b5e20);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#confirmBtn:hover {
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .track-container {
+        grid-template-columns: 1fr;
+    }
+}

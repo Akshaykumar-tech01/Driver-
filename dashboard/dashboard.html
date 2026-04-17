@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driver Dashboard | Farm2Fork</title>
+
+    <link rel="stylesheet" href="../../shared/css/variables.css">
+    <link rel="stylesheet" href="../../shared/css/global.css">
+    <link rel="stylesheet" href="../../shared/css/responsive.css">
+    <link rel="stylesheet" href="../../shared/css/animations.css">
+
+    <link rel="stylesheet" href="../../shared/components/sidebar/sidebar.css">
+    <link rel="stylesheet" href="../../shared/components/navbar/navbar.css">
+
+    <link rel="stylesheet" href="./dashboard.css">
+</head>
+<body>
+
+    <div class="driver-layout">
+
+        <!-- Sidebar -->
+        <aside id="sidebar-container"></aside>
+
+        <main class="dashboard-main">
+
+            <!-- Navbar -->
+            <nav class="driver-navbar">
+
+                <!-- Left -->
+                <div class="nav-left">
+                    <img src="../../assets/images/logo.png" class="logo">
+                    <h2>Farm2Fork</h2>
+                </div>
+            
+                <!-- Center (Navigation Buttons) -->
+                <div class="nav-center">
+                    <a href="../dashboard/dashboard.html">Dashboard</a>
+                    <a href="../navigation/navigation.html">Navigation</a>
+                    <a href="../track-order/track-order.html">Track</a>
+                    <a href="../earnings/earnings.html">Earnings</a>
+                    <a href="../profile/profile.html">Profile</a>
+                </div>
+
+                <!-- Right -->
+                <div class="nav-right">
+            
+                    <div class="status-badge">● Online</div>
+            
+                    <div class="nav-icons">
+                        <span class="icon">🔔</span>
+                    </div>
+            
+                    <div class="profile-mini">
+                       <div class="avatar">D</div>
+                    </div>
+
+                </div>
+
+            </nav>
+
+            <!-- Welcome Header -->
+            <section class="welcome-section">
+                <div>
+                    <h1>Good Morning, Driver 👋</h1>
+                    <p>Ready to complete your deliveries today?</p>
+                </div>
+
+                <div class="status-toggle">
+                    <span>Online</span>
+                    <label class="switch">
+                        <input type="checkbox" checked id="availabilityToggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </section>
+
+            <!-- Stats Cards -->
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <h3>₹1,280</h3>
+                    <p>Today's Earnings</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>12</h3>
+                    <p>Completed Deliveries</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>3</h3>
+                    <p>Active Orders</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>4.9 ★</h3>
+                    <p>Driver Rating</p>
+                </div>
+            </section>
+
+            <!-- Active Delivery -->
+            <section class="active-order-card">
+                <div class="order-top">
+                    <h2>Active Delivery</h2>
+                    <span class="badge">In Progress</span>
+                </div>
+
+                <div class="order-details">
+                    <div>
+                        <p><strong>Order ID:</strong> #F2F-4582</p>
+                        <p><strong>Pickup:</strong> Green Valley Farm</p>
+                        <p><strong>Drop:</strong> Sector 15, Noida</p>
+                    </div>
+
+                    <div>
+                        <p><strong>Distance:</strong> 8.4 KM</p>
+                        <p><strong>ETA:</strong> 18 mins</p>
+                        <p><strong>Earnings:</strong> ₹140</p>
+                    </div>
+                </div>
+
+                <div class="order-actions">
+                    <button id="startNavigationBtn">Start Navigation</button>
+                    <button class="secondary" id="trackOrderBtn">Track Order</button>
+                </div>
+            </section>
+
+            <!-- Upcoming Orders -->
+            <section class="upcoming-orders">
+                <h2>Upcoming Deliveries</h2>
+
+                <div class="order-list">
+                    <div class="mini-order-card">
+                        <p>#F2F-4583</p>
+                        <span>4 KM Away</span>
+                    </div>
+
+                    <div class="mini-order-card">
+                        <p>#F2F-4584</p>
+                        <span>7 KM Away</span>
+                    </div>
+
+                    <div class="mini-order-card">
+                        <p>#F2F-4585</p>
+                        <span>10 KM Away</span>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../../shared/js/component-loader.js"></script>
+    <script src="../../shared/js/permission-check.js"></script>
+    <script src="../../shared/js/order-manager.js"></script>
+
+    <script src="./dashboard.js"></script>
+
+</body>
+</html>

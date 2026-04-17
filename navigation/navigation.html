@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driver Navigation | Farm2Fork</title>
+
+    <link rel="stylesheet" href="../../shared/css/variables.css">
+    <link rel="stylesheet" href="../../shared/css/global.css">
+    <link rel="stylesheet" href="../../shared/css/responsive.css">
+    <link rel="stylesheet" href="../../shared/css/animations.css">
+
+    <link rel="stylesheet" href="../../shared/components/sidebar/sidebar.css">
+    <link rel="stylesheet" href="../../shared/components/navbar/navbar.css">
+
+    <link rel="stylesheet" href="./navigation.css">
+</head>
+<body>
+
+<div class="driver-layout">
+
+    <aside id="sidebar-container"></aside>
+
+    <main class="navigation-main">
+
+        <header id="navbar-container"></header>
+
+        <!-- Page Header -->
+        <section class="page-header">
+            <div>
+                <h1>Delivery Navigation</h1>
+                <p>Navigate efficiently to pickup and drop locations</p>
+            </div>
+
+            <div class="trip-status">
+                <span class="live-dot"></span>
+                Active Trip
+            </div>
+        </section>
+
+        <!-- Navigation Grid -->
+        <section class="navigation-grid">
+
+            <!-- Map Panel -->
+            <div class="map-card">
+                <div class="map-placeholder">
+                    <div class="map-overlay">
+                        <h3>Live Route Map</h3>
+                        <p>Map API Integration Placeholder</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Route Details -->
+            <div class="route-info-card">
+
+                <h2>Trip Details</h2>
+
+                <div class="route-block pickup">
+                    <h4>Pickup Point</h4>
+                    <p id="pickupAddress">Green Valley Farm, Greater Noida</p>
+                </div>
+
+                <div class="route-line"></div>
+
+                <div class="route-block drop">
+                    <h4>Drop Location</h4>
+                    <p id="dropAddress">Sector 15, Noida</p>
+                </div>
+
+                <div class="trip-stats">
+                    <div class="trip-stat">
+                        <span>Distance</span>
+                        <strong id="tripDistance">8.4 KM</strong>
+                    </div>
+
+                    <div class="trip-stat">
+                        <span>ETA</span>
+                        <strong id="tripEta">18 Min</strong>
+                    </div>
+                </div>
+
+                <div class="route-actions">
+                    <button id="arrivedPickupBtn">Arrived at Pickup</button>
+                    <button id="pickupConfirmedBtn" class="secondary">Pickup Confirmed</button>
+                    <button id="supportBtn" class="danger">Emergency Support</button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../../shared/js/component-loader.js"></script>
+<script src="../../shared/js/permission-check.js"></script>
+<script src="../../shared/js/order-manager.js"></script>
+<script src="./navigation.js"></script>
+
+</body>
+</html>

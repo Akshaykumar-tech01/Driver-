@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earnings | Driver</title>
+
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="../../shared/css/variables.css">
+    <link rel="stylesheet" href="../../shared/css/global.css">
+    <link rel="stylesheet" href="../../shared/css/responsive.css">
+    <link rel="stylesheet" href="../../shared/css/animations.css">
+
+    <!-- Components -->
+    <link rel="stylesheet" href="../../shared/components/sidebar/sidebar.css">
+    <link rel="stylesheet" href="../../shared/components/navbar/navbar.css">
+
+    <!-- Page CSS -->
+    <link rel="stylesheet" href="./earnings.css">
+</head>
+<body>
+
+<div class="driver-layout">
+
+    <aside id="sidebar-container"></aside>
+
+    <main class="earnings-main">
+
+        <header id="navbar-container"></header>
+
+        <!-- Header -->
+        <section class="page-header">
+            <h1>Earnings Overview</h1>
+            <p>Track your income and performance</p>
+        </section>
+
+        <!-- Stats -->
+        <section class="stats-grid" id="statsContainer"></section>
+
+        <!-- Charts -->
+        <section class="charts-grid">
+            <div class="card">
+                <h2>Weekly Earnings</h2>
+                <canvas id="weeklyChart"></canvas>
+            </div>
+
+            <div class="card">
+                <h2>Monthly Earnings</h2>
+                <canvas id="monthlyChart"></canvas>
+            </div>
+        </section>
+
+        <!-- Payout History -->
+        <section class="card">
+            <h2>Payout History</h2>
+            <div id="payoutContainer"></div>
+        </section>
+
+    </main>
+
+</div>
+
+<!-- Shared JS -->
+<script src="../../shared/js/component-loader.js"></script>
+<script src="../../shared/js/permission-check.js"></script>
+<script src="../../shared/js/order-manager.js"></script>
+
+<!-- Page JS -->
+<script src="./earnings.js"></script>
+
+</body>
+</html>

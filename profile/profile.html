@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driver Profile | Farm2Fork</title>
+
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="../../shared/css/variables.css">
+    <link rel="stylesheet" href="../../shared/css/global.css">
+    <link rel="stylesheet" href="../../shared/css/responsive.css">
+    <link rel="stylesheet" href="../../shared/css/animations.css">
+
+    <!-- Components -->
+    <link rel="stylesheet" href="../../shared/components/sidebar/sidebar.css">
+    <link rel="stylesheet" href="../../shared/components/navbar/navbar.css">
+
+    <!-- Page CSS -->
+    <link rel="stylesheet" href="./profile.css">
+</head>
+<body>
+
+<div class="driver-layout">
+
+    <aside id="sidebar-container"></aside>
+
+    <main class="profile-main">
+
+        <header id="navbar-container"></header>
+
+        <!-- Profile Header -->
+        <section class="profile-header">
+            <div class="profile-info">
+                <div class="avatar" id="avatar">D</div>
+
+                <div>
+                    <h1 id="driverName">Driver Name</h1>
+                    <p id="driverEmail">driver@email.com</p>
+                </div>
+            </div>
+
+            <div class="status-toggle">
+                <span>Available</span>
+                <label class="switch">
+                    <input type="checkbox" id="availabilityToggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </section>
+
+        <!-- Grid -->
+        <section class="profile-grid">
+
+            <!-- Personal Info -->
+            <div class="card">
+                <h2>Personal Information</h2>
+                <div id="personalInfo"></div>
+            </div>
+
+            <!-- Vehicle Info -->
+            <div class="card">
+                <h2>Vehicle Information</h2>
+                <div id="vehicleInfo"></div>
+            </div>
+
+            <!-- Documents -->
+            <div class="card">
+                <h2>Documents</h2>
+                <div id="documentsContainer"></div>
+            </div>
+
+            <!-- Performance -->
+            <div class="card">
+                <h2>Performance</h2>
+                <div id="performanceContainer"></div>
+            </div>
+
+        </section>
+
+        <!-- Actions -->
+        <section class="profile-actions">
+            <button id="logoutBtn" class="danger">Logout</button>
+        </section>
+
+    </main>
+
+</div>
+
+<!-- Shared JS -->
+<script src="../../shared/js/component-loader.js"></script>
+<script src="../../shared/js/permission-check.js"></script>
+<script src="../../shared/js/auth-handler.js"></script>
+
+<!-- Page JS -->
+<script src="./profile.js"></script>
+
+</body>
+</html>
